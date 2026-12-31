@@ -17,7 +17,7 @@ typedef struct { double x, y; } City;
 #define CITY_LINE_LIMIT 255  /* 每行最多的字节数，不含 LF 和字符串结束符 */
 
 typedef struct {
-    size_t n;                  /* 1 到 CITY_LIMIT，包含配送站 */
+    size_t n;                  /* 1 到 CITY_LIMIT，包含起始城市 */
     size_t start;              /* 0 <= start < n */
     City points[CITY_LIMIT];   /* 仅前 n 项有效，编号为输入顺序 */
 } Instance;
